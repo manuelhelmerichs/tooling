@@ -1,6 +1,6 @@
 ---
 name: tooling
-description: "Use when setting up projects or new agent skills, installing project dependencies or temporary tools, or managing this machine."
+description: "Use when setting up new projects, installing temporary tools, or managing the configuration of this machine."
 ---
 
 # Tooling
