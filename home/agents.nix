@@ -8,7 +8,6 @@ let
   skills = [
     "library"
     "tooling"
-    "zettelkasten"
   ];
 
   # Agent runtimes and the skills subdirectory each one reads.
